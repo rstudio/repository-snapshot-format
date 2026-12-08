@@ -1,6 +1,6 @@
 module github.com/rstudio/repository-snapshot-format
 
-go 1.21
+go 1.26.12
 
 require (
 	github.com/spf13/cobra v1.10.2
