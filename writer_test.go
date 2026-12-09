@@ -1295,7 +1295,7 @@ func (s *WriterSuite) TestWriteObjectArrayOfArrays() {
 	// an array of arrays was encountered.
 	pbuf := &bytes.Buffer{}
 	err = Print(pbuf, bufio.NewReader(buf))
-	fmt.Printf(pbuf.String())
+	fmt.Print(pbuf.String())
 	s.Require().Nil(err)
 	s.Require().Equal(`
 -----------------------------------------
